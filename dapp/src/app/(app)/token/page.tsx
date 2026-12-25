@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CopyButton } from "@/components/CopyButton";
-import { BUY_URL, DYN_TOKEN, X_HANDLE, X_URL } from "@/components/SocialLink";
+import { BUY_URL, DYN_TOKEN, GITHUB_URL, X_HANDLE, X_URL } from "@/components/SocialLink";
 import { addresses, GOV_SYMBOL, NETWORK_NAME } from "@/lib/dex";
 
 const EXPLORER = `https://robinhoodchain.blockscout.com/token/${DYN_TOKEN}`;
@@ -73,6 +73,14 @@ export default function TokenPage() {
               </a>
             </dd>
           </div>
+          <div>
+            <dt>Source and docs</dt>
+            <dd>
+              <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+                github.com/dynamousapp
+              </a>
+            </dd>
+          </div>
         </dl>
         {locks ? (
           <p className="notice ok">
@@ -85,7 +93,7 @@ export default function TokenPage() {
           </p>
         )}
         <p className="muted token-note">
-          The Dynamous contracts have not been audited. Nothing on this page is advice to buy.
+          Nothing on this page is advice to buy.
         </p>
       </section>
     </>
