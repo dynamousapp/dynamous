@@ -74,6 +74,8 @@ See [Keeper](keeper.md).
 
 ## Where to see the fee
 
+<p align="center"><img src="assets/market.png" alt="A market page showing the fee being charged right now" width="92%"></p>
+
 Each market's page on the site shows the fee being charged right now, the session or state that
 sets it, the band and the hard cap. The same numbers can be read from the hook: `modelOf`,
 `bandOf`, `hoursOf`, `volParamsOf`, `pegOf`, `overrideOf` and `HARD_CAP`.

@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Dynamous" width="100%"></p>
+
 # Dynamous documentation
 
 Dynamous is an exchange on Uniswap v4 where each market's swap fee follows its asset, with weekly

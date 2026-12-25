@@ -1,5 +1,7 @@
 # Locking and voting
 
+<p align="center"><img src="assets/lock-vote-earn.png" alt="How one epoch works: lock, vote, emit, earn" width="92%"></p>
+
 ## Locks
 
 `VotingEscrow` locks DYN into a veNFT for 1 to 104 weeks.

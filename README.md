@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="https://dynamous.io"><img src="docs/assets/banner.png" alt="Dynamous: fees that move with the market" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://dynamous.io"><img alt="App" src="https://img.shields.io/badge/app-dynamous.io-5fd4b1?style=flat-square&labelColor=0b0d10"></a>
+  <a href="docs/README.md"><img alt="Docs" src="https://img.shields.io/badge/docs-read-5fd4b1?style=flat-square&labelColor=0b0d10"></a>
+  <img alt="Solidity" src="https://img.shields.io/badge/solidity-0.8.26-eceff3?style=flat-square&labelColor=0b0d10">
+  <img alt="Uniswap v4" src="https://img.shields.io/badge/uniswap-v4%20hooks-eceff3?style=flat-square&labelColor=0b0d10">
+  <img alt="Chain" src="https://img.shields.io/badge/chain-4663-eceff3?style=flat-square&labelColor=0b0d10">
+  <a href="https://x.com/DynamousApp"><img alt="X" src="https://img.shields.io/badge/X-@DynamousApp-eceff3?style=flat-square&labelColor=0b0d10"></a>
+</p>
+
 # Dynamous
 
 A dynamic-fee exchange built on Uniswap v4 hooks, with ve(3,3) emissions. The governance token
