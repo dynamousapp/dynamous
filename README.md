@@ -12,6 +12,11 @@ is Dynamous (DYN). **The contracts are unaudited. Do not use them with real fund
 | X | https://x.com/DynamousApp |
 | Network | Robinhood Chain (chain 4663) |
 
+## Documentation
+
+The [docs](docs/README.md) explain the fee models with their numbers, liquidity and staking, locking and
+voting, the token, the contracts' roles and limits, the keeper, and the security status.
+
 ## Deployed contracts
 
 On Robinhood Chain. The same list is in [`deployments/4663.json`](deployments/4663.json).
