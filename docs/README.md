@@ -16,7 +16,7 @@ emissions directed by locked-token votes. It runs on Robinhood Chain (chain 4663
 | [Keeper](keeper.md) | The off-chain program and the limits the contracts put on it |
 | [Community tokens](community-tokens.md) | Markets anyone can open, and how they are kept apart |
 | [Points](points.md) | How the points score is counted |
-| [Security](security.md) | Audit status, known limits and how to report a problem |
+| [Security](security.md) | How users are protected, known limits and how to report a problem |
 | [FAQ](faq.md) | Short answers |
 
 Everything here describes the code in this repository. Where the mainnet deployment is older than

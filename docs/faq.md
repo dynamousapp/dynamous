@@ -35,8 +35,8 @@ See [The DYN token](token.md). Always compare the address.
 **Can I lock the DYN I bought on Pons?**
 Not yet. The voting escrow locks a different contract today; the token page explains why.
 
-**Is it audited?**
-No. See [Security](security.md).
+**Has it been audited?**
+A third-party audit has not been done yet. [Security](security.md) lists what protects users today.
 
 **Can the team take my liquidity?**
 No function allows it, and withdrawals cannot be paused. The admin's powers are listed in

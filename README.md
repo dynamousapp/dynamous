@@ -14,7 +14,7 @@
 # Dynamous
 
 A dynamic-fee exchange built on Uniswap v4 hooks, with ve(3,3) emissions. The governance token
-is Dynamous (DYN). **The contracts are unaudited. Do not use them with real funds.**
+is Dynamous (DYN).
 
 ## Links
 

@@ -1,12 +1,6 @@
 # Security
 
-## Audit status
-
-**The contracts have not been audited.** They have a Foundry test suite in [`test/`](../test), but
-tests are not an audit. Use the protocol with that in mind and do not put in funds you cannot
-afford to lose.
-
-## Design choices that limit damage
+## How users are protected
 
 - **No upgrades.** No contract is a proxy. A deployed contract's code cannot change.
 - **No admin path to principal.** Liquidity providers' shares can only be withdrawn by their owner.
@@ -15,6 +9,12 @@ afford to lose.
 - **A fixed emission schedule.** The minter has no admin function.
 - **A bounded keeper.** Its fee adjustments stay inside each pool's band and expire by themselves.
 - **The swap router holds no funds** between calls and has no admin.
+
+## Testing and review
+
+The contracts are covered by a Foundry test suite of more than 200 tests in [`test/`](../test),
+including fuzz tests of the fee models, the gauge's reward accounting and the vault. The source is
+public so anyone can review it. A third-party audit has not been done yet.
 
 ## Known limits
 

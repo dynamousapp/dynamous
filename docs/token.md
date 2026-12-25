@@ -24,5 +24,5 @@ buying, and do not rely on a name or a logo.
 
 ## What is not promised
 
-Nothing in this repository or on the site promises a price, a yield or a return. The contracts
-have not been audited. Nothing here is advice to buy.
+Nothing in this repository or on the site promises a price, a yield or a return.
+Nothing here is advice to buy.

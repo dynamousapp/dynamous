@@ -12,7 +12,6 @@ The page and the scripts below do the same thing; use one or the other. The page
 
 Read these first. None of them can be undone after step 3.
 
-- **The contracts have not been audited.** Real funds will be at risk from the first deposit. Decide whether that is acceptable before you deploy.
 - **The token is permanent.** Its name (`Dynamous`), symbol (`DYN`) and the one-off initial supply are fixed at deployment. After it, only the Minter can mint, on its weekly schedule.
 - **The hard fee cap is permanent.** `HARD_CAP` (default 5%) is the highest swap fee the hook can ever charge.
 - **The admin controls everything else**: fee models, pausing, roles. Plan for it to end up in a multisig.
@@ -187,7 +186,7 @@ The old router keeps working for anyone who still calls it.
 
 The vault (`src/LiquidityVault.sol`) is optional and separate: it lets people deposit with one
 token and leaves the price range to the keeper. Nothing else refers to it, so it can be added
-after everything else. It has not been audited, and it holds its depositors' liquidity.
+after everything else. It holds its depositors' liquidity.
 
 1. Open the Deploy page with the admin wallet. In section 5, **Deploy the liquidity vault**
    (any wallet can pay for this one), then **Let the keeper role rebalance**, then pick a range
@@ -220,7 +219,7 @@ Run the keeper with `--send` so that orders are paid out soon after the price ha
 them; it needs no role for this, only gas. Without a keeper, owners can still collect a filled
 order themselves, but an order nobody collects turns back if the price does.
 
-The contract is unaudited, like the rest. It holds every open order's liquidity in the hook
+The contract holds every open order's liquidity in the hook
 under its own name.
 
 ## Replacing the voting contracts
