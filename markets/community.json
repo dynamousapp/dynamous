@@ -1,0 +1,4 @@
+{
+  "note": "Tokens to list that are not in Robinhood's registry, such as community tokens. Fill in the contract address from the block explorer and a starting price in USDG times 1,000,000 (priceE6), then run markets/build_catalogue.py again. The configure script checks each address and symbol on-chain.",
+  "tokens": []
+}

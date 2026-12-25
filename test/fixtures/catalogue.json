@@ -1,0 +1,15 @@
+{
+  "chainId": 31337,
+  "markets": [
+    {"addr": "0x00000000000000000000000000000000000A0001", "category": "stock", "feed": "0x00000000000000000000000000000000000f0001", "name": "Feed Stock", "priceE6": 0, "symbol": "FEED"},
+    {"addr": "0x00000000000000000000000000000000000a0002", "category": "commodity", "feed": "0x0000000000000000000000000000000000000000", "name": "Gold Fund", "priceE6": 400000000, "symbol": "GOLD"},
+    {"addr": "0xFf000000000000000000000000000000000a0003", "category": "crypto", "feed": "0x0000000000000000000000000000000000000000", "name": "Wrapped Ether", "priceE6": 3000000000, "symbol": "WETH"},
+    {"addr": "0x00000000000000000000000000000000000A0004", "category": "community", "feed": "0x0000000000000000000000000000000000000000", "name": "Tiny Token", "priceE6": 42, "symbol": "TINY"},
+    {"addr": "0x00000000000000000000000000000000000a0005", "category": "etf", "feed": "0x0000000000000000000000000000000000000000", "name": "No Price Fund", "priceE6": 0, "symbol": "NOPX"},
+    {"addr": "0x00000000000000000000000000000000000A0006", "category": "stock", "feed": "0x0000000000000000000000000000000000000000", "name": "Impostor", "priceE6": 1000000, "symbol": "REAL"},
+    {"addr": "0x00000000000000000000000000000000000A0007", "category": "stock", "feed": "0x0000000000000000000000000000000000000000", "name": "Missing", "priceE6": 1000000, "symbol": "GONE"},
+    {"addr": "0x00000000000000000000000000000000000a0008", "category": "stock", "feed": "0x00000000000000000000000000000000000F0008", "name": "Stale Feed", "priceE6": 0, "symbol": "STAL"}
+  ],
+  "quote": "0x0000000000000000000000000000000000B00001",
+  "quoteSymbol": "USDG"
+}

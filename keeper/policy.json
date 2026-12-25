@@ -1,0 +1,35 @@
+{
+  "ttlSeconds": 600,
+  "refreshBelowSeconds": 240,
+  "hysteresisPips": 500,
+  "maxWritesPerCycle": 20,
+  "useUiMultiplier": true,
+  "pokeGauge": true,
+  "maxPokeRoundsPerPool": 8,
+  "maxPokeRoundsPerCycle": 24,
+  "vaults": {
+    "confirmCycles": 3,
+    "settleTicks": 30,
+    "maxDeviationPips": 10000,
+    "toleranceTicks": 30,
+    "minLiquidityPips": 990000,
+    "maxPerCycle": 4
+  },
+  "orders": {
+    "maxPerTransaction": 8,
+    "maxTransactionsPerCycle": 3,
+    "scanSize": 200
+  },
+  "default": {
+    "deviationThresholdPips": 5000,
+    "deviationSlope": 1,
+    "maxAdjustmentPips": 20000,
+    "staleAfterSeconds": 3600,
+    "haltAdjustmentPips": 10000
+  },
+  "categories": {
+    "crypto": { "deviationThresholdPips": 3000, "maxAdjustmentPips": 9500 },
+    "community": { "deviationThresholdPips": 10000 },
+    "stable": { "deviationThresholdPips": 1000, "maxAdjustmentPips": 4900 }
+  }
+}

@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.26"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+fs_permissions = [
+  { access = "read-write", path = "./dapp/src/generated" },
+  { access = "read-write", path = "./deployments" },
+  { access = "read", path = "./markets" },
+  { access = "read", path = "./test/fixtures" },
+]
+
+[fuzz]
+runs = 512
